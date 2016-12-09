@@ -10,7 +10,7 @@ Note: this is teaching, not production code. The goal is directness and clarity.
 But if you just want to play with the code and noodle around, the steps are:
 
 1. Create a folder on your computer
-2. Right-click & download Babylon.max.js into this folder *** IMPORTANT THIS IS THE GAME ENGINE ***
+2. Right-click & download [Babylon.max.js](http://www.babylonjs.com/babylon.max.js) into this folder *** IMPORTANT THIS IS THE GAME ENGINE ***
 3. Open a text editor and copy the code into the text editor
 4. Save the file as simplex.html. This file MUST BE IN THE SAME FOLDER as babylon.max.js
 5. Double click on the file to open it up in a browser; Or, start up your favorite browser, type Ctrl-O, and open file to play the game.
